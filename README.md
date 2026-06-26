@@ -298,13 +298,18 @@ db.tasks.deleteOne(...)
 
 * Database Creation
 * Collection Creation
+POST:(Create)
 * insertOne()
 * insertMany()
+GET:(Read)
 * find()
 * findOne()
+PUT: (Update)
 * updateOne()
 * updateMany()
+DELETE:
 * deleteOne()
 * deleteMany()
+
 * One-to-Many Relationship using ObjectId Reference
 * Basic MongoDB CRUD Operations
